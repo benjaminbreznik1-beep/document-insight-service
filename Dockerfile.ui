@@ -1,0 +1,14 @@
+FROM python:3.10-slim
+
+WORKDIR /app
+
+COPY requirements-ui.txt .
+RUN pip install --no-cache-dir -r requirements-ui.txt
+
+COPY ui.py .
+
+ENV API_URL=http://api:8000
+
+EXPOSE 7860
+
+CMD ["python", "ui.py"]

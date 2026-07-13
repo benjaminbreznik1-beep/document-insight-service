@@ -1,0 +1,8 @@
+venv/
+ui_venv/
+storage/
+__pycache__/
+*.pyc
+*.log
+*.webp
+Tech Assignment_AI Backend Developer.pdf
